@@ -16,7 +16,11 @@ Screenshot your code and working UI where appropriate
 
 https://github.com/BNU-550/asp-mvc-contoso-kayleysyrett.git
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![SS](https://user-images.githubusercontent.com/73078305/139502499-4a07d27f-0afe-4c12-b3dd-33483b870c99.JPG)
+![SS2](https://user-images.githubusercontent.com/73078305/139502503-20b53dc7-63e4-4476-8eb5-c49a62fd9af2.JPG)
+![SS3](https://user-images.githubusercontent.com/73078305/139502505-45f3a420-ec75-4823-8c44-bce84458ecf5.JPG)
+![SS5](https://user-images.githubusercontent.com/73078305/139502507-6a714deb-300c-40a3-ae11-76cc91acb5a1.JPG)
+![SS34](https://user-images.githubusercontent.com/73078305/139502508-2e440db5-e9e6-4a7a-b8da-f8cbab82b623.JPG)
 
 ## Question 5 (1 mark)
 
