@@ -22,7 +22,6 @@ their enrolled course details on the one page/view
 
 https://github.com/BNU-550/asp-mvc-contoso-kayleysyrett.git
 
-![SS](https://user-images.githubusercontent.com/73078305/143621795-90167d0e-87fe-49b3-91a8-6d10ae1478cf.JPG)
 
 ## Task 3 (4 marks) Overposting
 
