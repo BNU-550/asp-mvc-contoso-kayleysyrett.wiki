@@ -12,7 +12,9 @@ Scaffolding is a framework that generates code for ASP.NET Web applications. It 
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+https://github.com/BNU-550/asp-mvc-contoso-kayleysyrett.git
+
+ [INSERT YOUR SCREENSHOT HERE]
 
 ## Task 3 (4 marks) Overposting
 
