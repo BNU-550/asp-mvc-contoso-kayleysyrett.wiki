@@ -14,6 +14,8 @@ https://github.com/BNU-550/asp-razor-contoso-kayleysyrett.git
 ![IndexPage](https://user-images.githubusercontent.com/73078305/143658668-fe1aff98-21c9-43d1-9cd7-a92c689eda9d.JPG)
 ![Students](https://user-images.githubusercontent.com/73078305/143658667-1d1e2e53-e33d-4aad-9573-47242d692dab.JPG)
 ![Students details](https://user-images.githubusercontent.com/73078305/143658666-5c87bc4a-535e-42fe-8be0-30a9c35cbdf8.JPG)
+![Students details improved](https://user-images.githubusercontent.com/73078305/143659350-a149ae16-568d-4cc6-b807-9b920e414079.JPG)
+
 
 [Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0)
 
