@@ -7,7 +7,7 @@ Scaffolding is a framework that generates code for ASP.NET Web applications. It 
 
 ## Task 2 (8 marks) – Showing Related Data
 
-[Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-5.0#overposting)     
+[Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-5.0#overposting)   
 
 https://github.com/BNU-550/asp-razor-contoso-kayleysyrett.git
 
