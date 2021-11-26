@@ -6,8 +6,7 @@ Research and explain what ASP.NET Scaffolding is and why it is useful -
 Scaffolding is a framework that generates code for ASP.NET Web applications. It adds code to your project which interacts with data models. This is an efficient way to reduce development time. 
 
 ## Task 2 (8 marks) – Showing Related Data
-
-[Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-5.0#overposting)     
+    
 [Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0)
 
 Modify the Student Details page so that it shows the student details together with
