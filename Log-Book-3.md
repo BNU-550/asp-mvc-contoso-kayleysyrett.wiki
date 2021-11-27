@@ -48,7 +48,7 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] 
+https://github.com/BNU-550/asp-mvc-contoso-kayleysyrett.git
 
 ![Student List ASC](https://user-images.githubusercontent.com/73078305/143677871-fca21cb3-baf0-4caa-a222-182cf424c250.JPG)
 ![Student List DESC](https://user-images.githubusercontent.com/73078305/143677877-4799bf6d-092e-4b7d-8865-b465cc351003.JPG)
