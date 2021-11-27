@@ -48,7 +48,7 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-https://github.com/BNU-550/asp-mvc-contoso-kayleysyrett.git
+https://github.com/BNU-550/ASP_MVC_Contoso2.git
 
 Student List ascending 
 ![Student List ASC](https://user-images.githubusercontent.com/73078305/143677871-fca21cb3-baf0-4caa-a222-182cf424c250.JPG)
