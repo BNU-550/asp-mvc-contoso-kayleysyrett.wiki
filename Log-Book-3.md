@@ -33,6 +33,10 @@ https://github.com/BNU-550/asp-mvc-contoso-kayleysyrett.git
 
 Explain what over posting is and how to protect against it.
 
+Mass assignment, also known as over-posting, is an attack used on websites that involve some sort of model-binding to a request. It is used to set values on the server that a developer did not expect to be set.
+
+You may overcome this by using the Bind property [bind] to protect against overposting. 
+
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
