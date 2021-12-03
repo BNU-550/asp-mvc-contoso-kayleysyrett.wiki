@@ -26,7 +26,14 @@ https://github.com/BNU-550/asp-mvc-contoso-kayleysyrett.git
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+Partech.nl. 2021. Introduction to Entity Framework. [online] Available at: <https://www.partech.nl/en/publications/2020/11/introduction-to-entity-framework#> [Accessed 20 November 2021].
+
+Main benefits of EF: 
+
+- Less development time and cost 
+- Provides auto-generated code and allows developers to visually design models and mapping of databases.
+- It allows easy mapping of Business Objects.
+- It helps to perform fast CRUD operations in .NET Applications.
 
 ## Question 6 (6 marks)
 
@@ -37,10 +44,15 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+- Database First - is where the model is created from an existing database. It is stored as an .edmx file where the classes are generated. The model is able to be viewed and also changed in the entity framework designer. This process is an alternative to model and code first, the model codes are created via the database and is a direct link between the database and the controller. 
+
+- Model First - is where the model is created via the entity framework designer and after that a database schema is generated. The entities, relationships and inheritances are created and after that the database is generated from the model. 
+
+- Code First - This is where the database is not created first and the database design is able to happen after the writing of entity classes and their properties. 
+
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+Code first - generating the DB from our code. 
